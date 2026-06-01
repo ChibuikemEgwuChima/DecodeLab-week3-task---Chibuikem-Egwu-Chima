@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Decodelabs Week 3 Task</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Interactive Webpage </h1>
+
+    <section class="card">
+      <h2>Controls</h2>
+
+      <div class="row">
+        <button id="actionBtn" type="button">Click me</button>
+        <span id="counter" class="pill">Clicks: 0</span>
+      </div>
+
+      <label class="toggle">
+        <input id="modeToggle" type="checkbox" />
+        <span class="toggle-ui" aria-hidden="true"></span>
+        <span class="toggle-label">Enable “Focus Mode”</span>
+      </label>
+    </section>
+
+    <section class="card">
+      <h2>Dynamic Content</h2>
+      <p id="statusText" class="status">Press the button to see updates.</p>
+      <p id="modeText" class="muted">Current mode: Normal</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
